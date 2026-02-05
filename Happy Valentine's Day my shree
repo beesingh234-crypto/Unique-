@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>For Shraddha ❤️</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #fff0f5; margin: 0; }
+    .card { max-width: 500px; margin: 40px auto; background: white; padding: 24px; border-radius: 16px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); text-align: center; }
+    h1 { color: #ff3b7f; }
+    p { font-size: 18px; line-height: 1.6; }
+    .heart { font-size: 48px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="heart">❤️</div>
+    <h1>For Shraddha</h1>
+    <p>
+      You are so beautiful and cute.  
+      Every time I think of you, my heart smiles.  
+      You are very special to me.
+    </p>
+    <p>
+      Will you be my Valentine? 💖
+    </p>
+    <p>— From me, always 🌹</p>
+  </div>
+</body>
+</html>
